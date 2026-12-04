@@ -44,9 +44,9 @@ import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.WWHelper;
 import org.openide.util.lookup.ServiceProvider;
 import se.trixon.almond.nbp.dialogs.NbMessage;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.FxHelper;
 
 /**
  *
@@ -208,10 +208,10 @@ public class PhotosLayerBundle extends LayerBundle {
         trackAttributes.setDrawOutline(true);
         trackAttributes.setOutlineOpacity(0.8);
         trackAttributes.setOutlineWidth(mOptions.getWidth());
-        trackAttributes.setOutlineMaterial(new Material(FxHelper.colorToColor(mOptions.getTrackColor())));
+        trackAttributes.setOutlineMaterial(new Material(SwingFxHelper.colorToColor(mOptions.getTrackColor())));
 
         var gapAttributes = (BasicShapeAttributes) trackAttributes.copy();
-        gapAttributes.setOutlineMaterial(new Material(FxHelper.colorToColor(mOptions.getGapColor())));
+        gapAttributes.setOutlineMaterial(new Material(SwingFxHelper.colorToColor(mOptions.getGapColor())));
 
         Collections.sort(mLineNodes, Comparator.comparing(LineNode::getDate));
         var dateFormat = FastDateFormat.getInstance(mOptions.getSplitBy().getPattern());

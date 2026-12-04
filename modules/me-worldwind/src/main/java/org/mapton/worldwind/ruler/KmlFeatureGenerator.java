@@ -24,7 +24,7 @@ import gov.nasa.worldwind.util.measure.MeasureTool;
 import java.util.ArrayList;
 import javafx.geometry.Point3D;
 import org.mapton.api.MKmlCreator;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.swingfx.SwingFxHelper;
 
 /**
  *
@@ -90,11 +90,11 @@ class KmlFeatureGenerator extends MKmlCreator {
     }
 
     private String getColorFill() {
-        return FxHelper.colorToHexABGR(mMeasureTool.getFillColor());
+        return SwingFxHelper.colorToHexABGR(mMeasureTool.getFillColor());
     }
 
     private String getColorLine() {
-        return FxHelper.colorToHexABGR(mMeasureTool.getLineColor());
+        return SwingFxHelper.colorToHexABGR(mMeasureTool.getLineColor());
     }
 
     private ArrayList<Point3D> getCoordinates() {

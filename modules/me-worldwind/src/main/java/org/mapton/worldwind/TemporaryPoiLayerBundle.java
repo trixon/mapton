@@ -34,6 +34,7 @@ import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.WWHelper;
 import org.openide.util.Exceptions;
 import org.openide.util.lookup.ServiceProvider;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.fx.FxHelper;
 
@@ -90,7 +91,7 @@ public class TemporaryPoiLayerBundle extends LayerBundle {
 
                     PointPlacemarkAttributes attrs = new PointPlacemarkAttributes(placemark.getDefaultAttributes());
                     attrs.setImageAddress("images/pushpins/plain-white.png");
-                    attrs.setImageColor(FxHelper.colorToColor(FxHelper.colorFromHexRGBA(poi.getColor())));
+                    attrs.setImageColor(SwingFxHelper.colorToColor(FxHelper.colorFromHexRGBA(poi.getColor())));
                     attrs.setScale(Mapton.getScalePinImage());
                     attrs.setLabelScale(Mapton.getScalePinLabel());
                     placemark.setAttributes(attrs);

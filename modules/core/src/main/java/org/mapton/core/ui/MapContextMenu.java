@@ -61,6 +61,7 @@ import se.trixon.almond.util.SystemHelper;
 import se.trixon.almond.util.SystemHelperFx;
 import se.trixon.almond.util.fx.FxHelper;
 import se.trixon.almond.util.swing.FileHelper;
+import se.trixon.almond.util.swing.SwingHelper;
 
 /**
  *
@@ -254,7 +255,7 @@ public class MapContextMenu {
                         menuItem.setOnAction(event -> {
                             String s = provider.getUrl();
                             Mapton.getLog().v("Copy location", s);
-                            SystemHelper.copyToClipboard(s);
+                            SwingHelper.copyToClipboard(s);
                         });
                     }
 

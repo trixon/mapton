@@ -46,13 +46,13 @@ import se.trixon.almond.nbp.Almond;
 import se.trixon.almond.nbp.NbLog;
 import se.trixon.almond.nbp.about.AboutAction;
 import se.trixon.almond.nbp.dialogs.NbOptionalDialog;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.PrefsHelper;
 import se.trixon.almond.util.SystemHelper;
 import se.trixon.almond.util.fx.AboutModel;
 import se.trixon.almond.util.fx.FxHelper;
 import se.trixon.almond.util.fx.PopOverWatcher;
-import se.trixon.almond.util.icons.material.MaterialIcon;
 import se.trixon.almond.util.swing.SwingHelper;
 
 /**
@@ -108,8 +108,8 @@ public class Initializer implements Runnable {
 
         SwingUtilities.invokeLater(() -> {
             var iconColor = sOptions.getIconColor();
-            MaterialIcon.setDefaultColor(iconColor);
-            se.trixon.almond.util.icons.material.swing.MaterialIcon.setDefaultColor(FxHelper.colorToColor(iconColor));
+            se.trixon.almond.util.icons.material.fx.MaterialIcon.setDefaultColor(iconColor);
+            se.trixon.almond.util.icons.material.swing.MaterialIcon.setDefaultColor(SwingFxHelper.colorToColor(iconColor));
         });
 
         try {//This is an attempt to reduce window system lag on start
@@ -126,7 +126,7 @@ public class Initializer implements Runnable {
             Almond.setFrame(frame);
 
             if (SystemUtils.IS_OS_MAC) {
-                AboutAction.setFx(true);
+//                AboutAction.setFx(true);
                 try {
                     String path = "/" + SystemHelper.getPackageAsPath(Initializer.class) + "logo.png";
                     var bufferedImage = ImageIO.read(Initializer.class.getResource(path));

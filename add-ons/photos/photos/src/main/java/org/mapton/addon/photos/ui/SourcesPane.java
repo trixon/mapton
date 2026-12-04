@@ -42,7 +42,7 @@ import org.openide.NotifyDescriptor;
 import org.openide.util.Exceptions;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.util.icons.material.fx.MaterialIcon;
 
 /**
  *

@@ -30,6 +30,7 @@ import org.openide.awt.ActionID;
 import org.openide.awt.ActionReference;
 import org.openide.awt.ActionRegistration;
 import org.openide.util.actions.Presenter;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.SystemHelper;
 import se.trixon.almond.util.fx.FxHelper;
 
@@ -67,7 +68,7 @@ public final class AppMenuToolBarAction extends AbstractAction implements Presen
 
     private void init() {
         if (!Mapton.getThemeBackgroundColor().equals(Mapton.getThemeBackgroundColor())) {
-            mPanel.setBackground(FxHelper.colorToColor(Mapton.getThemeBackgroundColor()));
+            mPanel.setBackground(SwingFxHelper.colorToColor(Mapton.getThemeBackgroundColor()));
         }
 
         mPanel.add(mFxPanel, BorderLayout.EAST);

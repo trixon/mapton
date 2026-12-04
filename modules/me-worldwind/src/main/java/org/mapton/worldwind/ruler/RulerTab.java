@@ -50,10 +50,9 @@ import static org.mapton.api.Mapton.getIconSizeToolBarInt;
 import org.mapton.worldwind.ModuleOptions;
 import static org.mapton.worldwind.ModuleOptions.*;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelperFx;
 import se.trixon.almond.util.fx.FxActionCheck;
 import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.util.icons.material.fx.MaterialIcon;
 
 /**
  *
@@ -116,7 +115,7 @@ public class RulerTab extends Tab {
     }
 
     private void copyPointList() {
-        SystemHelperFx.copyToClipboard(String.join(", ", mPointListTextArea.getText().split("\n")));
+        FxHelper.copyToClipboard(String.join(", ", mPointListTextArea.getText().split("\n")));
     }
 
     private void createUI() {

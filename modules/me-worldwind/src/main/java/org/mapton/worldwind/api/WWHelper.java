@@ -36,7 +36,7 @@ import org.mapton.api.MLatLonBox;
 import org.mapton.api.MPoiStyle.ImageLocation;
 import org.mapton.worldwind.LayerObjectView;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.swingfx.SwingFxHelper;
 
 /**
  *
@@ -107,7 +107,7 @@ public class WWHelper {
     }
 
     public static Material createMaterial(javafx.scene.paint.Color color) {
-        return new Material(FxHelper.colorToAwtColor(color));
+        return new Material(SwingFxHelper.colorToAwtColor(color));
     }
 
     public static ArrayList<LatLon> createNodes(Position position, double radius, int nodes, double offsetAzimuth) {

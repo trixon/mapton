@@ -32,6 +32,7 @@ import org.mapton.api.MOptions;
 import static org.mapton.api.MOptions.*;
 import org.mapton.worldwind.api.LayerBundle;
 import org.openide.util.lookup.ServiceProvider;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.fx.FxHelper;
 
 /**
@@ -208,7 +209,7 @@ public class GridLayerBundle extends LayerBundle {
         var shapeAttributes = new BasicShapeAttributes();
         shapeAttributes.setDrawOutline(true);
         shapeAttributes.setOutlineWidth(grid.getLineWidth());
-        shapeAttributes.setOutlineMaterial(new Material(FxHelper.colorToColor(FxHelper.colorFromHexRGBA(grid.getColor()))));
+        shapeAttributes.setOutlineMaterial(new Material(SwingFxHelper.colorToColor(FxHelper.colorFromHexRGBA(grid.getColor()))));
 
         var cooTrans = MCooTrans.getCooTrans(grid.getCooTrans());
         String pathType = cooTrans.isOrthogonal() ? AVKey.GREAT_CIRCLE : AVKey.LINEAR;

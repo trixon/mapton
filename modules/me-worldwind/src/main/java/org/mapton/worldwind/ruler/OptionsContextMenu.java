@@ -42,6 +42,7 @@ import org.mapton.api.MDict;
 import org.mapton.worldwind.ModuleOptions;
 import static org.mapton.worldwind.ModuleOptions.*;
 import org.openide.util.NbBundle;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.fx.FxHelper;
 
@@ -141,7 +142,7 @@ public class OptionsContextMenu extends ContextMenu {
         var color = FxHelper.colorFromHexRGBA(mOptions.get(key, FxHelper.colorToHexRGBA(defaultColor)));
         colorPicker.setValue(color);
 
-        return FxHelper.colorToColor(color);
+        return SwingFxHelper.colorToColor(color);
     }
 
     private void initListeners() {
@@ -198,7 +199,7 @@ public class OptionsContextMenu extends ContextMenu {
             var source = (ColorPicker) actionEvent.getSource();
             var color = source.getValue();
             color = Color.color(color.getRed(), color.getGreen(), color.getBlue(), mOpacitySlider.getValue());
-            java.awt.Color awtColor = FxHelper.colorToColor(color);
+            java.awt.Color awtColor = SwingFxHelper.colorToColor(color);
             String key = null;
 
             if (source == mLineColorPicker) {
@@ -247,7 +248,7 @@ public class OptionsContextMenu extends ContextMenu {
             mOptions.put(KEY_RULER_OPACITY, opacity);
             var color = mBackgroundColorPicker.getValue();
             color = Color.color(color.getRed(), color.getGreen(), color.getBlue(), opacity);
-            java.awt.Color awtColor = FxHelper.colorToColor(color);
+            java.awt.Color awtColor = SwingFxHelper.colorToColor(color);
             mMeasureTool.setFillColor(awtColor);
         });
         mLineWidthSpinner.valueProperty().addListener((observable, oldValue, newValue) -> {

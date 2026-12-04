@@ -49,6 +49,7 @@ import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.SystemHelper;
 import se.trixon.almond.util.fx.FxHelper;
 import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.util.swing.SwingHelper;
 
 /**
  *
@@ -332,7 +333,7 @@ public class BookmarksView extends BorderPane {
                         item.setOnAction(actionEvent -> {
                             String s = provider.getUrl();
                             Mapton.getLog().v("Open location", s);
-                            SystemHelper.copyToClipboard(s);
+                            SwingHelper.copyToClipboard(s);
                         });
                         break;
 

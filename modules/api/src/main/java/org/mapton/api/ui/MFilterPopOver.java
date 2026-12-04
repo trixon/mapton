@@ -44,11 +44,11 @@ import org.mapton.api.ui.forms.FormFilter;
 import org.openide.util.NbBundle;
 import org.openide.util.NbPreferences;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
 import se.trixon.almond.util.fx.DelayedResetRunner;
 import se.trixon.almond.util.fx.FxActionCheck;
 import se.trixon.almond.util.fx.FxHelper;
 import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.util.swing.SwingHelper;
 
 /**
  *
@@ -147,7 +147,7 @@ public abstract class MFilterPopOver extends MPopOver implements MPresetActions 
     public abstract void clear();
 
     public void copyNames(List<String> names) {
-        SystemHelper.copyToClipboard(String.join("\n", names) + "\n");
+        SwingHelper.copyToClipboard(String.join("\n", names) + "\n");
     }
 
     public ResourceBundle getBundle() {

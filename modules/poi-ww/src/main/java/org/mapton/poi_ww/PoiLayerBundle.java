@@ -29,6 +29,7 @@ import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.WWHelper;
 import org.openide.util.lookup.ServiceProvider;
 import se.trixon.almond.nbp.Almond;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.fx.FxHelper;
 
 /**
@@ -83,7 +84,7 @@ public class PoiLayerBundle extends LayerBundle {
                         placemark.setLabelText(poi.getName());
                         attrs.setImageAddress("images/pushpins/plain-white.png");
                         try {
-                            attrs.setImageColor(FxHelper.colorToColor(FxHelper.colorFromHexRGBA(poi.getColor())));
+                            attrs.setImageColor(SwingFxHelper.colorToColor(FxHelper.colorFromHexRGBA(poi.getColor())));
                         } catch (Exception e) {
                             // nvm?
                         }
@@ -98,7 +99,7 @@ public class PoiLayerBundle extends LayerBundle {
                             attrs.setImageAddress(style.getImageUrl());
                             attrs.setScale(style.getImageScale());
                             try {
-                                attrs.setImageColor(FxHelper.colorToColor(FxHelper.colorFromHexRGBA(style.getImageColor())));
+                                attrs.setImageColor(SwingFxHelper.colorToColor(FxHelper.colorFromHexRGBA(style.getImageColor())));
                             } catch (Exception e) {
                                 // nvm?
                             }

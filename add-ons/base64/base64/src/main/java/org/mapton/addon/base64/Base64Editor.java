@@ -40,10 +40,9 @@ import org.openide.util.NbBundle;
 import org.openide.util.lookup.ServiceProvider;
 import se.trixon.almond.nbp.dialogs.NbMessage;
 import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
 import se.trixon.almond.util.fx.FxHelper;
 import se.trixon.almond.util.fx.control.LogPanel;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.util.icons.material.fx.MaterialIcon;
 
 /**
  *
@@ -152,7 +151,7 @@ public class Base64Editor extends MEditorSystem {
         decodeAction.setGraphic(MaterialIcon._Navigation.CHEVRON_LEFT.getImageView(getIconSizeToolBarInt(), Mapton.getThemeForegroundColor()));
 
         var copyAction = new Action(Dict.COPY.toString(), event -> {
-            SystemHelper.copyToClipboard(mPreviewLogPanel.getText());
+            FxHelper.copyToClipboard(mPreviewLogPanel.getText());
         });
         copyAction.setGraphic(MaterialIcon._Content.CONTENT_COPY.getImageView(getIconSizeToolBarInt(), Mapton.getThemeForegroundColor()));
 

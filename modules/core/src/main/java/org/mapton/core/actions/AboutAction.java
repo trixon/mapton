@@ -24,6 +24,7 @@ import se.trixon.almond.nbp.dialogs.NbAbout;
 import se.trixon.almond.util.PomInfo;
 import se.trixon.almond.util.SystemHelper;
 import se.trixon.almond.util.swing.AboutModel;
+import se.trixon.almond.util.swing.SwingHelper;
 
 @ActionID(
         category = "Mapton",
@@ -35,7 +36,7 @@ public final class AboutAction implements ActionListener {
     public void actionPerformed(ActionEvent e) {
         var c = Initializer.class;
         var pomInfo = new PomInfo(Initializer.class, "org.mapton", "mapton-core");
-        var aboutModel = new AboutModel(SystemHelper.getBundle(c, "about"), SystemHelper.getResourceAsImageIcon(c, "logo.png"));
+        var aboutModel = new AboutModel(SystemHelper.getBundle(c, "about"), SwingHelper.getResourceAsImageIcon(c, "logo.png"));
         aboutModel.setAppDate(ModuleHelper.getBuildTime(c));
         aboutModel.setAppVersion(pomInfo.getVersion());
 

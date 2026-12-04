@@ -26,6 +26,7 @@ import javafx.beans.property.StringProperty;
 import javafx.scene.paint.Color;
 import org.mapton.api.ui.MPresetActions;
 import org.openide.util.NbPreferences;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.OptionsBase;
 import se.trixon.almond.util.fx.FxHelper;
 
@@ -79,11 +80,11 @@ public class WatermarkOptions extends OptionsBase implements MPresetActions {
     }
 
     public java.awt.Color getBackgroundColor() {
-        return FxHelper.colorToColor(mBackgroundColorProperty.get());
+        return SwingFxHelper.colorToColor(mBackgroundColorProperty.get());
     }
 
     public java.awt.Color getBorderColor() {
-        return FxHelper.colorToColor(mBorderColorProperty.get());
+        return SwingFxHelper.colorToColor(mBorderColorProperty.get());
     }
 
     public double getBorderSize() {
@@ -91,7 +92,7 @@ public class WatermarkOptions extends OptionsBase implements MPresetActions {
     }
 
     public java.awt.Color getFontColor() {
-        return FxHelper.colorToColor(mFontColorProperty.get());
+        return SwingFxHelper.colorToColor(mFontColorProperty.get());
     }
 
     public int getFontSize() {

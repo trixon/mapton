@@ -20,15 +20,15 @@ import java.util.ArrayList;
 import java.util.stream.Collectors;
 import javax.swing.JFileChooser;
 import org.controlsfx.control.action.Action;
-import se.trixon.almond.nbp.FileChooserHelper;
 import org.mapton.api.MNotificationIcons;
 import static org.mapton.api.Mapton.getIconSizeToolBarInt;
 import org.openide.awt.NotificationDisplayer;
 import org.openide.util.Exceptions;
 import se.trixon.almond.nbp.Almond;
+import se.trixon.almond.nbp.FileChooserHelper;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.fx.FxActionSwing;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.util.icons.material.fx.MaterialIcon;
 
 /**
  *

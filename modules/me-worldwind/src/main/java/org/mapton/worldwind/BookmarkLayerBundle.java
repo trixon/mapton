@@ -30,6 +30,7 @@ import org.mapton.worldwind.api.AnnotationManager;
 import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.WWHelper;
 import org.openide.util.lookup.ServiceProvider;
+import se.trixon.almond.swingfx.SwingFxHelper;
 import se.trixon.almond.util.Dict;
 import se.trixon.almond.util.fx.FxHelper;
 
@@ -93,7 +94,7 @@ public class BookmarkLayerBundle extends LayerBundle {
 
                         var attrs = new PointPlacemarkAttributes(placemark.getDefaultAttributes());
                         attrs.setImageAddress("images/pushpins/plain-white.png");
-                        attrs.setImageColor(FxHelper.colorToColor(FxHelper.colorFromHexRGBA(bookmark.getColor())));
+                        attrs.setImageColor(SwingFxHelper.colorToColor(FxHelper.colorFromHexRGBA(bookmark.getColor())));
                         attrs.setScale(Mapton.getScalePinImage());
                         attrs.setLabelScale(Mapton.getScalePinLabel());
                         placemark.setAttributes(attrs);
