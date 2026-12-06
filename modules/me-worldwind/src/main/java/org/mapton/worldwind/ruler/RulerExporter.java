@@ -25,20 +25,20 @@ import java.util.LinkedHashMap;
 import javax.swing.JFileChooser;
 import org.apache.commons.io.FilenameUtils;
 import org.apache.commons.lang3.time.FastDateFormat;
-import se.trixon.almond.nbp.FileChooserHelper;
 import org.mapton.api.MKmlCreator;
 import org.mapton.api.MOptions;
 import org.openide.filesystems.FileChooserBuilder;
 import org.openide.util.Exceptions;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.nbp.Almond;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.io.Geo;
-import se.trixon.almond.util.io.GeoHeader;
-import se.trixon.almond.util.io.GeoLine;
-import se.trixon.almond.util.io.GeoPoint;
-import se.trixon.almond.util.swing.FileHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.nbp.FileChooserHelper;
+import se.trixon.almond.swing.FileHelper;
+import se.trixon.almond.swing.SwingHelper;
+import se.trixon.almond.swing.io.Geo;
+import se.trixon.almond.swing.io.GeoHeader;
+import se.trixon.almond.swing.io.GeoLine;
+import se.trixon.almond.swing.io.GeoPoint;
 
 /**
  *

@@ -21,7 +21,7 @@ import java.io.IOException;
 import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.LayerBundleManager;
 import org.openide.util.Exceptions;
-import se.trixon.almond.util.swing.FileHelper;
+import se.trixon.almond.swing.FileHelper;
 
 /**
  *

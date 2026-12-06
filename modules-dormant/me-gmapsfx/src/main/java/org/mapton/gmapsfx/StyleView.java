@@ -29,7 +29,7 @@ import javafx.scene.layout.VBox;
 import org.mapton.gmapsfx.api.MapStyle;
 import org.openide.util.Lookup;
 import org.openide.util.LookupEvent;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

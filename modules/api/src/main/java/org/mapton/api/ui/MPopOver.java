@@ -24,8 +24,8 @@ import javafx.scene.layout.Priority;
 import javafx.scene.layout.VBox;
 import org.controlsfx.control.PopOver;
 import org.controlsfx.control.action.Action;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.PopOverWatcher;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.swingfx.PopOverWatcher;
 
 /**
  *

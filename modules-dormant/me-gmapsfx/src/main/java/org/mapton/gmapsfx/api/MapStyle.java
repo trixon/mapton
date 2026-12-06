@@ -22,7 +22,7 @@ import javafx.beans.property.StringProperty;
 import org.apache.commons.io.IOUtils;
 import org.openide.util.Exceptions;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

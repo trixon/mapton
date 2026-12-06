@@ -63,12 +63,12 @@ import org.mapton.worldwind.api.WWHelper;
 import org.openide.awt.Actions;
 import org.openide.util.Exceptions;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
-import se.trixon.almond.util.fx.DelayedResetRunner;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.StringHelper;
+import se.trixon.almond.fx.DelayedResetRunner;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

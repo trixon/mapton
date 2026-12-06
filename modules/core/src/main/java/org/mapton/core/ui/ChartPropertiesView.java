@@ -47,13 +47,13 @@ import org.mapton.core.api.ChartStartPoint;
 import org.mapton.core.ui.simple_object_storage.BaseTab;
 import org.openide.util.Lookup;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.BindingHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.Spacer;
-import se.trixon.almond.util.fx.session.SessionCheckBox;
-import se.trixon.almond.util.fx.session.SessionComboBox;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.BindingHelper;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.Spacer;
+import se.trixon.almond.fx.session.SessionCheckBox;
+import se.trixon.almond.fx.session.SessionComboBox;
 
 /**
  *

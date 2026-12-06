@@ -18,7 +18,7 @@ package org.mapton.core.ui.simple_object_storage;
 import java.util.ResourceBundle;
 import org.mapton.api.MSimpleObjectStorageString;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

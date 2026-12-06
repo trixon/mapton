@@ -21,10 +21,10 @@ import org.mapton.core.Initializer;
 import org.openide.awt.ActionID;
 import se.trixon.almond.nbp.core.ModuleHelper;
 import se.trixon.almond.nbp.dialogs.NbAbout;
-import se.trixon.almond.util.PomInfo;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.swing.AboutModel;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.core.PomInfo;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.swing.AboutModel;
+import se.trixon.almond.swing.SwingHelper;
 
 @ActionID(
         category = "Mapton",

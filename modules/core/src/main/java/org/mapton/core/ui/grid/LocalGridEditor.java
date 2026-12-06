@@ -24,8 +24,8 @@ import org.mapton.api.MLocalGridManager;
 import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
 import org.openide.NotifyDescriptor;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

@@ -25,7 +25,7 @@ import org.openide.awt.ActionRegistration;
 import org.openide.awt.Actions;
 import org.openide.util.NbBundle.Messages;
 import se.trixon.almond.nbp.Almond;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 @ActionID(
         category = "Mapton",

@@ -21,7 +21,7 @@ import com.google.gson.reflect.TypeToken;
 import java.util.ArrayList;
 import java.util.TreeMap;
 import org.mapton.geonames.GeoNamesQuickSearchProvider;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

@@ -29,9 +29,9 @@ import javafx.scene.control.TreeItem;
 import org.apache.commons.lang3.ObjectUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
-import se.trixon.almond.util.fx.DelayedResetRunner;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.StringHelper;
+import se.trixon.almond.fx.DelayedResetRunner;
 
 /**
  *

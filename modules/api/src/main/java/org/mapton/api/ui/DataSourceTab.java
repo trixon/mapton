@@ -23,7 +23,7 @@ import javafx.scene.text.Font;
 import org.apache.commons.io.FilenameUtils;
 import org.apache.commons.lang3.Strings;
 import org.mapton.api.MDataSource;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

@@ -23,8 +23,8 @@ import javafx.beans.property.SimpleStringProperty;
 import javafx.beans.property.StringProperty;
 import javafx.scene.paint.Color;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.OptionsBase;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.core.OptionsBase;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

@@ -17,7 +17,7 @@ package org.mapton.api;
 
 import java.util.HashSet;
 import org.apache.commons.lang3.ObjectUtils;
-import se.trixon.almond.util.MathHelper;
+import se.trixon.almond.core.MathHelper;
 
 /**
  *

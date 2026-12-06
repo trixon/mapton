@@ -20,10 +20,10 @@ import org.mapton.api.MKey;
 import org.mapton.api.Mapton;
 import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

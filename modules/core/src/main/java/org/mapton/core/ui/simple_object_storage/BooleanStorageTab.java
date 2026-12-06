@@ -27,7 +27,7 @@ import org.apache.commons.lang3.Strings;
 import org.controlsfx.control.ToggleSwitch;
 import org.mapton.api.MSimpleObjectStorageBoolean;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

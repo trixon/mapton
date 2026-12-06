@@ -90,7 +90,7 @@
         <!-- Trixon -->
         <dependency>
             <groupId>se.trixon.almond</groupId>
-            <artifactId>almond-nbp-core</artifactId>
+            <artifactId>nbp-core</artifactId>
         </dependency>
     </dependencies>
     <properties>

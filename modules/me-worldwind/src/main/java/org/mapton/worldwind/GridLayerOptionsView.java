@@ -17,7 +17,7 @@ package org.mapton.worldwind;
 
 import javafx.scene.layout.BorderPane;
 import org.mapton.core.ui.grid.GridOptionsView;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

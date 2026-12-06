@@ -31,7 +31,7 @@ import org.mapton.api.Mapton;
 import org.mapton.api.jackson.LocalDateTimeDeserializer;
 import org.mapton.api.jackson.LocalDateTimeSerializer;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

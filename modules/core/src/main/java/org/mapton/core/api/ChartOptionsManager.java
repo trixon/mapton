@@ -27,7 +27,7 @@ import org.mapton.api.MAvgPeriod;
 import org.mapton.api.MKey;
 import org.mapton.api.Mapton;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.fx.BindingHelper;
+import se.trixon.almond.fx.BindingHelper;
 
 /**
  *

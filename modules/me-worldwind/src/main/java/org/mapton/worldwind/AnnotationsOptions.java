@@ -24,8 +24,8 @@ import javafx.beans.property.SimpleObjectProperty;
 import javafx.beans.property.StringProperty;
 import org.mapton.api.ui.MPresetActions;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.OptionsBase;
-import se.trixon.almond.util.fx.BindingHelper;
+import se.trixon.almond.fx.BindingHelper;
+import se.trixon.almond.fx.OptionsBase;
 
 /**
  *

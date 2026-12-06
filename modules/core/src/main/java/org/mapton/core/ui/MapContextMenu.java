@@ -54,14 +54,13 @@ import org.openide.filesystems.FileChooserBuilder;
 import org.openide.util.Exceptions;
 import org.openide.util.Lookup;
 import org.openide.util.NbBundle;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.FxHelper;
 import se.trixon.almond.nbp.Almond;
 import se.trixon.almond.nbp.FileChooserHelper;
-import se.trixon.almond.util.Scaler;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.SystemHelperFx;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.swing.FileHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.FileHelper;
+import se.trixon.almond.swing.Scaler;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *
@@ -86,7 +85,7 @@ public class MapContextMenu {
     private void copyImage() {
         mContextMenu.hide();
         try {
-            SystemHelperFx.copyToClipboard(getEngine().getImageRenderer().call());
+            SwingHelper.copyToClipboard(getEngine().getImageRenderer().call());
         } catch (Exception ex) {
             Exceptions.printStackTrace(ex);
         }

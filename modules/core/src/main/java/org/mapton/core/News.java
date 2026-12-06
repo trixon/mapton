@@ -17,7 +17,7 @@ package org.mapton.core;
 
 import org.openide.util.lookup.ServiceProvider;
 import se.trixon.almond.nbp.core.news.NewsProvider;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

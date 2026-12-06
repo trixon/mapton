@@ -23,8 +23,8 @@ import javafx.scene.text.Font;
 import org.mapton.api.MOptions;
 import static org.mapton.api.MOptions.*;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

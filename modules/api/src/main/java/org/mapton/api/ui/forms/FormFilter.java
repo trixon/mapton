@@ -50,9 +50,9 @@ import org.mapton.api.MCircleFilterManager;
 import org.mapton.api.MPolygonFilterManager;
 import org.mapton.api.ui.MInfoPopOver;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
-import se.trixon.almond.util.fx.DelayedResetRunner;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.StringHelper;
+import se.trixon.almond.fx.DelayedResetRunner;
 
 /**
  *

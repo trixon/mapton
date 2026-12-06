@@ -16,7 +16,7 @@
 package org.mapton.core.ui.commandbox;
 
 import org.mapton.api.MCommandBoxItemSystem;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

@@ -42,11 +42,11 @@ import org.controlsfx.glyphfont.Glyph;
 import org.openide.modules.InstalledFileLocator;
 import org.openide.modules.Places;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.ExecutionFlow;
-import se.trixon.almond.util.GlobalState;
-import se.trixon.almond.util.Log;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.core.ExecutionFlow;
+import se.trixon.almond.core.GlobalState;
+import se.trixon.almond.core.Log;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

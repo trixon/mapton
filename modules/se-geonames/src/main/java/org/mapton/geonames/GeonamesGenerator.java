@@ -30,7 +30,7 @@ import org.apache.commons.io.FileUtils;
 import org.mapton.api.MPrint;
 import org.mapton.api.Mapton;
 import org.mapton.geonames.api.Geoname;
-import se.trixon.almond.util.MathHelper;
+import se.trixon.almond.core.MathHelper;
 
 /**
  *

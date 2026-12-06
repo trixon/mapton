@@ -26,8 +26,8 @@ import org.apache.commons.lang3.SystemUtils;
 import org.controlsfx.control.PopOver;
 import org.controlsfx.control.action.Action;
 import org.mapton.api.MOptions;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.PopOverWatcher;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.swingfx.PopOverWatcher;
 
 /**
  *

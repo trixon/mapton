@@ -39,10 +39,10 @@ import org.mapton.api.MCrsManager;
 import org.mapton.api.MOptions;
 import org.openide.util.NbBundle;
 import se.trixon.almond.nbp.fx.FxPanel;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.FilterableListSelectionView;
-import se.trixon.almond.util.fx.control.LogPanel;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.FilterableListSelectionView;
+import se.trixon.almond.fx.component.LogPanel;
 
 /**
  *

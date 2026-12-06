@@ -25,7 +25,7 @@ import org.mapton.api.MBookmarkManager;
 import org.mapton.api.report.MReport;
 import org.mapton.api.report.MReportSystem;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

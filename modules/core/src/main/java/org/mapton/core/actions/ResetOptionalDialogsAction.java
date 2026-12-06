@@ -23,7 +23,7 @@ import org.openide.awt.ActionRegistration;
 import org.openide.util.NbBundle.Messages;
 import se.trixon.almond.nbp.dialogs.NbMessage;
 import se.trixon.almond.nbp.dialogs.NbOptionalDialog;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 @ActionID(
         category = "Tools",

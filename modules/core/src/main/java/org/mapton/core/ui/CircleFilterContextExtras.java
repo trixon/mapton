@@ -26,9 +26,9 @@ import org.openide.awt.Actions;
 import org.openide.util.NbBundle;
 import org.openide.util.NbPreferences;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.PrefsHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.PrefsHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

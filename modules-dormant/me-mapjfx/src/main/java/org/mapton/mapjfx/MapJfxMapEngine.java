@@ -47,8 +47,8 @@ import org.mapton.api.MLatLonBox;
 import org.mapton.api.Mapton;
 import org.openide.util.Exceptions;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.MathHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.core.MathHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

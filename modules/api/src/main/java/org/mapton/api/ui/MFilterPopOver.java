@@ -43,12 +43,12 @@ import static org.mapton.api.Mapton.getIconSizeToolBarInt;
 import org.mapton.api.ui.forms.FormFilter;
 import org.openide.util.NbBundle;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.DelayedResetRunner;
-import se.trixon.almond.util.fx.FxActionCheck;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.DelayedResetRunner;
+import se.trixon.almond.fx.FxActionCheck;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

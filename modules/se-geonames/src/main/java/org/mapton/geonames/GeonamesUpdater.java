@@ -20,7 +20,7 @@ import org.mapton.api.MUpdater;
 import org.mapton.geonames.api.GeonamesManager;
 import org.openide.util.Exceptions;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

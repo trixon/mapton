@@ -20,7 +20,7 @@ import javafx.scene.control.Tab;
 import org.mapton.api.MGenericLoader;
 import org.mapton.api.MGenericSaver;
 import org.mapton.api.MSimpleObjectStorageManager;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

@@ -17,7 +17,7 @@ package org.mapton.api;
 
 import java.util.Calendar;
 import org.apache.commons.lang3.time.FastDateFormat;
-import se.trixon.almond.util.GlobalState;
+import se.trixon.almond.core.GlobalState;
 
 public class MPrint {
 

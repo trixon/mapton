@@ -20,7 +20,7 @@ import java.io.File;
 import java.io.IOException;
 import org.openide.util.Exceptions;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 import org.mapton.api.MContextMenuItem;
 
 /**

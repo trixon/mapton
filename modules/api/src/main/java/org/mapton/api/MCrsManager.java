@@ -33,7 +33,7 @@ import org.geotools.api.referencing.crs.CoordinateReferenceSystem;
 import org.geotools.referencing.CRS;
 import org.openide.util.Lookup;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

@@ -15,7 +15,7 @@
  */
 package org.mapton.api.report;
 
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

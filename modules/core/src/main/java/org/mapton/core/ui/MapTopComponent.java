@@ -60,10 +60,10 @@ import org.openide.windows.TopComponent;
 import org.openide.windows.WindowManager;
 import se.trixon.almond.nbp.FileChooserHelper;
 import se.trixon.almond.nbp.dialogs.NbSnapHelper;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.DelayedResetRunner;
-import se.trixon.almond.util.swing.SwingHelper;
-import se.trixon.almond.util.swing.dialogs.SimpleDialog;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.DelayedResetRunner;
+import se.trixon.almond.swing.SwingHelper;
+import se.trixon.almond.swing.dialogs.SimpleDialog;
 
 /**
  * Top component which displays something.

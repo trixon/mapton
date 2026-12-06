@@ -35,11 +35,11 @@ import org.netbeans.api.settings.ConvertAsProperties;
 import org.openide.util.NbBundle;
 import org.openide.windows.TopComponent;
 import se.trixon.almond.nbp.core.SelectionLockManager;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.GlobalStateChangeEvent;
-import se.trixon.almond.util.fx.PropertyItem;
-import se.trixon.almond.util.fx.control.LogPanel;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.GlobalStateChangeEvent;
+import se.trixon.almond.fx.PropertyItem;
+import se.trixon.almond.fx.component.LogPanel;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  * Generic Property TopComponent

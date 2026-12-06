@@ -20,8 +20,8 @@ import javafx.scene.layout.StackPane;
 import org.controlsfx.control.MaskerPane;
 import org.controlsfx.control.NotificationPane;
 import static org.mapton.api.Mapton.getIconSizeToolBar;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

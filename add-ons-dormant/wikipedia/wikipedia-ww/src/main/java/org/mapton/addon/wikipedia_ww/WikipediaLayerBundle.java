@@ -30,8 +30,8 @@ import org.mapton.api.Mapton;
 import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.WWHelper;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

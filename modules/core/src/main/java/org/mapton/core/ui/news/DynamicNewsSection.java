@@ -19,8 +19,8 @@ import java.util.ArrayList;
 import org.mapton.api.MKey;
 import org.mapton.api.Mapton;
 import se.trixon.almond.nbp.core.news.NewsItem;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

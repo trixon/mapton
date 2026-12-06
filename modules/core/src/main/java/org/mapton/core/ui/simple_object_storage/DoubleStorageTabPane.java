@@ -16,7 +16,7 @@
 package org.mapton.core.ui.simple_object_storage;
 
 import org.mapton.api.MSimpleObjectStorageDouble;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

@@ -24,7 +24,7 @@ import org.mapton.api.MCooTrans;
 import org.mapton.api.MCoordinateFileInput;
 import org.mapton.api.MCoordinateFileOpener;
 import org.mapton.api.MCrsManager;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

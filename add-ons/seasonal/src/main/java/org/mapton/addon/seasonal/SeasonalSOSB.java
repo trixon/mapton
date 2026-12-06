@@ -19,7 +19,7 @@ import java.util.ResourceBundle;
 import org.mapton.api.MSimpleObjectStorageBoolean;
 import org.openide.util.NbBundle;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

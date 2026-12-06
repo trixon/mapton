@@ -83,10 +83,10 @@ import org.mapton.worldwind.api.WWHelper;
 import org.mapton.worldwind.api.WmsLayerLoader;
 import org.openide.util.Exceptions;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.GraphicsHelper;
-import se.trixon.almond.util.swing.FileHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.FileHelper;
+import se.trixon.almond.swing.GraphicsHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

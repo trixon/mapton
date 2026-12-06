@@ -28,8 +28,8 @@ import javafx.scene.paint.Color;
 import org.mapton.addon.photos.api.SplitBy;
 import org.mapton.api.ui.MPresetActions;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.OptionsBase;
-import se.trixon.almond.util.fx.BindingHelper;
+import se.trixon.almond.fx.BindingHelper;
+import se.trixon.almond.fx.OptionsBase;
 
 /**
  *

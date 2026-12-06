@@ -35,9 +35,9 @@ import java.util.TimeZone;
 import javax.imageio.ImageIO;
 import org.apache.commons.io.FileUtils;
 import org.mapton.addon.photos.api.MapoSource;
-import se.trixon.almond.util.GraphicsHelper;
-import se.trixon.almond.util.ImageScaler;
-import se.trixon.almond.util.Scaler;
+import se.trixon.almond.swing.GraphicsHelper;
+import se.trixon.almond.swing.ImageScaler;
+import se.trixon.almond.swing.Scaler;
 
 /**
  *

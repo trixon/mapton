@@ -18,7 +18,7 @@ package org.mapton.addon.wikipedia;
 import java.util.concurrent.TimeUnit;
 import org.openide.modules.OnStart;
 import se.trixon.almond.nbp.Almond;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

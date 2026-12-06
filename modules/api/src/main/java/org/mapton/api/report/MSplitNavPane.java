@@ -40,10 +40,10 @@ import org.mapton.api.Mapton;
 import org.mapton.api.report.MSplitNavSettings.TitleMode;
 import org.openide.util.Lookup;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import static se.trixon.almond.util.fx.FxHelper.getScaledFontSize;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.StringHelper;
+import se.trixon.almond.fx.FxHelper;
+import static se.trixon.almond.fx.FxHelper.getScaledFontSize;
 
 /**
  *

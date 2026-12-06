@@ -17,7 +17,7 @@ package org.mapton.api;
 
 import java.util.Locale;
 import java.util.ResourceBundle;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

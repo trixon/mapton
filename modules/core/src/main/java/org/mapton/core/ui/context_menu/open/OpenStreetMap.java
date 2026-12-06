@@ -17,7 +17,7 @@ package org.mapton.core.ui.context_menu.open;
 
 import java.util.Locale;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.MathHelper;
+import se.trixon.almond.core.MathHelper;
 import org.mapton.api.MContextMenuItem;
 
 /**

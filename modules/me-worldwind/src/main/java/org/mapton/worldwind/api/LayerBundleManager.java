@@ -20,7 +20,7 @@ import gov.nasa.worldwind.layers.Layer;
 import org.mapton.api.MEngine;
 import org.mapton.worldwind.WorldWindMapEngine;
 import org.mapton.worldwind.WorldWindowPanel;
-import se.trixon.almond.util.swing.DelayedResetRunner;
+import se.trixon.almond.swing.DelayedResetRunner;
 
 /**
  *

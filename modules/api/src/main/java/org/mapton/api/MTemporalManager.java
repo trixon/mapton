@@ -31,8 +31,8 @@ import javafx.beans.property.SimpleLongProperty;
 import javafx.beans.property.SimpleObjectProperty;
 import javafx.beans.value.ChangeListener;
 import org.apache.commons.lang3.Strings;
-import se.trixon.almond.util.fx.DelayedResetRunner;
-import se.trixon.almond.util.fx.control.DateSelectionMode;
+import se.trixon.almond.fx.DelayedResetRunner;
+import se.trixon.almond.fx.component.DateSelectionMode;
 
 /**
  *

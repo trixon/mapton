@@ -28,7 +28,7 @@ import org.mapton.api.MLatLonBox;
 import org.mapton.worldwind.api.worldwind.AnalyticSurface;
 import org.mapton.worldwind.api.worldwind.AnalyticSurface.GridPointAttributes;
 import org.mapton.worldwind.api.worldwind.AnalyticSurfaceAttributes;
-import se.trixon.almond.util.MathHelper;
+import se.trixon.almond.swing.MathHelperSwing;
 
 /**
  *
@@ -154,14 +154,14 @@ public class AnalyticGrid {
         Color color = Color.getHSBColor((float) WWMath.mixSmooth(hueFactor, mMinHue, mMaxHue), 1f, 1f);
 
         if (value == 0) {
-            Point valuePoint = MathHelper.indexToPoint(pos, mDimension);
+            Point valuePoint = MathHelperSwing.indexToPoint(pos, mDimension);
             opacity = mNullOpacity;
             someValueFound:
             for (int x = -mZeroValueSearchRange; x < mZeroValueSearchRange + 1; x++) {
                 for (int y = -mZeroValueSearchRange; y < mZeroValueSearchRange + 1; y++) {
                     Point neighborPoint = new Point(valuePoint.x + x, valuePoint.y + y);
                     if (neighborPoint.x > -1 && neighborPoint.x < mWidth) {
-                        int idx = MathHelper.pointToIndex(neighborPoint, mDimension);
+                        int idx = MathHelperSwing.pointToIndex(neighborPoint, mDimension);
                         try {
                             if (values[idx] != 0) {
                                 opacity = mZeroOpacity;

@@ -51,11 +51,11 @@ import org.mapton.api.ui.MFilterPopOver;
 import static org.mapton.api.ui.MPopOver.GAP;
 import static org.mapton.api.ui.MPopOver.autoSize;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

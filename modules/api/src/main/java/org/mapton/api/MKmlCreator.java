@@ -38,7 +38,7 @@ import org.apache.commons.io.FileUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.Strings;
 import org.apache.commons.lang3.time.FastDateFormat;
-import se.trixon.almond.util.ext.GrahamScan;
+import se.trixon.almond.swing.ext.GrahamScan;
 
 /**
  *

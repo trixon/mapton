@@ -18,7 +18,7 @@ package org.mapton.api.ui.forms;
 import javafx.scene.Node;
 import static org.mapton.api.Mapton.getIconSizeToolBarInt;
 import org.mapton.api.ui.MPopOver;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  *

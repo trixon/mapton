@@ -31,8 +31,8 @@ import org.openide.awt.ActionReference;
 import org.openide.awt.ActionRegistration;
 import org.openide.util.actions.Presenter;
 import se.trixon.almond.swingfx.SwingFxHelper;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.FxHelper;
 
 @ActionID(category = "Mapton", id = "org.mapton.core.actions.MenuToolBarAction")
 @ActionRegistration(lazy = false, displayName = "menu tool bar")

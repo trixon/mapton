@@ -28,9 +28,9 @@ import org.controlsfx.control.action.ActionUtils;
 import org.mapton.api.MLocalGrid;
 import org.mapton.api.MLocalGridManager;
 import static org.mapton.api.Mapton.getIconSizeToolBarInt;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  *

@@ -35,7 +35,7 @@ import org.controlsfx.control.CheckTreeView;
 import org.mapton.api.MPoi;
 import org.mapton.api.MPoiManager;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.fx.DelayedResetRunner;
+import se.trixon.almond.fx.DelayedResetRunner;
 
 /**
  *

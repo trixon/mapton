@@ -28,9 +28,9 @@ import org.mapton.api.MSimpleObjectStorageManager;
 import org.openide.util.Exceptions;
 import org.openide.util.NbBundle;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

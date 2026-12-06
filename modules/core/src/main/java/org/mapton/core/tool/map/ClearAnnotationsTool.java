@@ -23,7 +23,7 @@ import org.mapton.api.MToolMapCommand;
 import org.mapton.core.actions.ClearAnnotationsAction;
 import org.openide.awt.Actions;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

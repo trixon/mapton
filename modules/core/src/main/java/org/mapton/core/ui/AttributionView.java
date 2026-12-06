@@ -31,9 +31,9 @@ import org.mapton.api.MDocumentInfo;
 import org.mapton.api.MKey;
 import org.mapton.api.Mapton;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.GlobalStateChangeEvent;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.core.GlobalStateChangeEvent;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

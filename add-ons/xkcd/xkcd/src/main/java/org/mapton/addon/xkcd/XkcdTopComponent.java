@@ -34,10 +34,10 @@ import org.openide.awt.ActionReferences;
 import org.openide.util.Exceptions;
 import org.openide.util.NbBundle;
 import org.openide.windows.TopComponent;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.LogPanel;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.LogPanel;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  * Top component which displays something.

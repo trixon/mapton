@@ -27,8 +27,8 @@ import org.mapton.api.Mapton;
 import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.WWHelper;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.GlobalStateChangeEvent;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.GlobalStateChangeEvent;
 
 /**
  *

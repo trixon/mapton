@@ -45,9 +45,9 @@ import org.mapton.api.jackson.LocalDateTimeSerializer;
 import org.openide.modules.Places;
 import org.openide.util.Exceptions;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.StringHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

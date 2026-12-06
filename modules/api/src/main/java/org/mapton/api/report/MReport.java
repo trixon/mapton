@@ -22,7 +22,7 @@ import javafx.scene.Node;
 import javafx.scene.web.WebView;
 import org.mapton.api.Mapton;
 import org.openide.util.Exceptions;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

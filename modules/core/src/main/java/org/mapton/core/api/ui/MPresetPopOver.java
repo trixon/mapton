@@ -44,13 +44,13 @@ import org.openide.modules.Places;
 import org.openide.util.Exceptions;
 import org.openide.util.NbPreferences;
 import se.trixon.almond.nbp.fx.NbEditableList;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.editable_list.DefaultEditableListItem;
-import se.trixon.almond.util.fx.control.editable_list.EditableList;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.StringHelper;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.editable_list.DefaultEditableListItem;
+import se.trixon.almond.fx.component.editable_list.EditableList;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  *

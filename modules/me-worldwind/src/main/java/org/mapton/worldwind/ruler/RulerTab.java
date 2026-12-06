@@ -49,10 +49,10 @@ import org.mapton.api.Mapton;
 import static org.mapton.api.Mapton.getIconSizeToolBarInt;
 import org.mapton.worldwind.ModuleOptions;
 import static org.mapton.worldwind.ModuleOptions.*;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxActionCheck;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.fx.MaterialIcon;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxActionCheck;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  *

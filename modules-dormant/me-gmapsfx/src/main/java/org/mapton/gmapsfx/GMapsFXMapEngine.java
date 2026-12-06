@@ -46,9 +46,9 @@ import static org.mapton.gmapsfx.ModuleOptions.*;
 import org.mapton.gmapsfx.api.MapStyle;
 import org.mapton.google_maps.api.GoogleMaps;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.MathHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.MathHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

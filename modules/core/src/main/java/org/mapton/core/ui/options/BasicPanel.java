@@ -29,7 +29,7 @@ import javafx.scene.text.Font;
 import org.mapton.api.MOptions;
 import org.openide.util.NbBundle;
 import se.trixon.almond.nbp.fx.FxPanel;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 final class BasicPanel extends javax.swing.JPanel {
 

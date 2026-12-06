@@ -21,8 +21,8 @@ import java.util.Date;
 import javafx.util.Duration;
 import javax.swing.Timer;
 import org.apache.commons.lang3.time.FastDateFormat;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

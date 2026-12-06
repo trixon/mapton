@@ -24,7 +24,7 @@
         <dependency>
             <groupId>se.trixon.netbeans-platform</groupId>
             <artifactId>basic</artifactId>
-            <version>31</version>
+            <version>32</version>
             <type>pom</type>
             <exclusions>
                 <exclusion>
@@ -215,11 +215,11 @@
         <!-- Trixon -->
         <dependency>
             <groupId>se.trixon.almond</groupId>
-            <artifactId>almond-nbp-actions</artifactId>
+            <artifactId>nbp-actions</artifactId>
         </dependency>
         <dependency>
             <groupId>se.trixon.almond</groupId>
-            <artifactId>almond-nbp-actions-osx</artifactId>
+            <artifactId>nbp-actions-osx</artifactId>
         </dependency>
         <!--        <dependency>
             <groupId>se.trixon.netbeans-plugin</groupId>

@@ -28,8 +28,8 @@ import org.mapton.api.Mapton;
 import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.WWHelper;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.GraphicsHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.swing.GraphicsHelper;
+import se.trixon.almond.swing.MaterialIcon;
 
 /**
  *

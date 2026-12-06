@@ -16,7 +16,7 @@
 package org.mapton.addon.wikipedia;
 
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.OptionsBase;
+import se.trixon.almond.core.OptionsBase;
 
 /**
  *

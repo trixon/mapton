@@ -28,7 +28,7 @@ import org.mapton.api.MOptions;
 import org.mapton.api.Mapton;
 import org.openide.awt.StatusLineElementProvider;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

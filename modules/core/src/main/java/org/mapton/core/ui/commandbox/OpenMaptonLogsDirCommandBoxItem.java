@@ -19,7 +19,7 @@ import java.io.File;
 import org.controlsfx.control.action.Action;
 import org.openide.modules.Places;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 import org.mapton.api.MCommandBoxItem;
 
 /**

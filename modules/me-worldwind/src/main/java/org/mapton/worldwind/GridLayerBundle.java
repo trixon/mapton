@@ -33,7 +33,7 @@ import static org.mapton.api.MOptions.*;
 import org.mapton.worldwind.api.LayerBundle;
 import org.openide.util.lookup.ServiceProvider;
 import se.trixon.almond.swingfx.SwingFxHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

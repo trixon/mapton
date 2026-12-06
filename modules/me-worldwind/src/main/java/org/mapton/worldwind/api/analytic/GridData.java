@@ -24,7 +24,7 @@ import java.util.List;
 import java.util.stream.DoubleStream;
 import org.mapton.api.MLatLon;
 import org.mapton.api.MLatLonBox;
-import se.trixon.almond.util.MathHelper;
+import se.trixon.almond.swing.MathHelperSwing;
 
 /**
  *
@@ -128,7 +128,7 @@ public class GridData {
 
         for (int x = 0; x < mWidth; x++) {
             for (int y = 0; y < mHeight; y++) {
-                int valueIndex = MathHelper.pointToIndex(new Point(x, y), dimension);
+                int valueIndex = MathHelperSwing.pointToIndex(new Point(x, y), dimension);
                 var cellPoint = new Point(x, mHeight - 1 - y);
 
                 switch (cellAggregate) {
@@ -171,7 +171,7 @@ public class GridData {
 
         for (int x = 0; x < mWidth; x++) {
             for (int y = 0; y < mHeight; y++) {
-                values[MathHelper.pointToIndex(new Point(x, y), dimension)] = getCellAverage(new Point(x, mHeight - 1 - y));
+                values[MathHelperSwing.pointToIndex(new Point(x, y), dimension)] = getCellAverage(new Point(x, mHeight - 1 - y));
             }
         }
 

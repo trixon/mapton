@@ -25,8 +25,8 @@ import javafx.scene.layout.BorderPane;
 import org.mapton.api.MDict;
 import org.mapton.api.MOptions;
 import org.mapton.api.Mapton;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

@@ -34,8 +34,8 @@ import javafx.collections.ObservableList;
 import org.apache.commons.io.FileUtils;
 import org.openide.util.Exceptions;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

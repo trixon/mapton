@@ -45,12 +45,12 @@ import org.mapton.api.MTemporalManager;
 import static org.mapton.api.Mapton.getIconSizeToolBarInt;
 import org.mapton.api.ui.forms.DateRangePane;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.DateHelper;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.session.SelectionModelSession;
-import se.trixon.almond.util.fx.session.SpinnerIntegerSession;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.core.DateHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.session.SelectionModelSession;
+import se.trixon.almond.fx.session.SpinnerIntegerSession;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  *

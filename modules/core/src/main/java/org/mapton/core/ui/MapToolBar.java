@@ -47,10 +47,10 @@ import org.mapton.core.ui.poi.PoisViewManager;
 import org.openide.awt.Actions;
 import org.openide.util.Lookup;
 import org.openide.windows.WindowManager;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxActionSwing;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
+import se.trixon.almond.swingfx.FxActionSwing;
 
 /**
  *

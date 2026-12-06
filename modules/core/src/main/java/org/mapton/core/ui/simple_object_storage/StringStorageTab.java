@@ -30,8 +30,8 @@ import org.apache.commons.lang3.StringUtils;
 import org.mapton.api.MSimpleObjectStorageString;
 import org.openide.util.Lookup;
 import org.openide.util.LookupEvent;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.FileChooserPane;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.FileChooserPane;
 
 /**
  *

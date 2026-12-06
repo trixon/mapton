@@ -24,11 +24,11 @@ import org.mapton.api.MNotificationIcons;
 import static org.mapton.api.Mapton.getIconSizeToolBarInt;
 import org.openide.awt.NotificationDisplayer;
 import org.openide.util.Exceptions;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.MaterialIcon;
 import se.trixon.almond.nbp.Almond;
 import se.trixon.almond.nbp.FileChooserHelper;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxActionSwing;
-import se.trixon.almond.util.icons.material.fx.MaterialIcon;
+import se.trixon.almond.swingfx.FxActionSwing;
 
 /**
  *

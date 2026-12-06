@@ -43,7 +43,7 @@ import org.mapton.api.MNotificationIcons;
 import org.openide.awt.NotificationDisplayer;
 import org.openide.util.Exceptions;
 import se.trixon.almond.nbp.NbPrint;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

@@ -19,7 +19,7 @@ import gov.nasa.worldwind.layers.SurfaceImageLayer;
 import java.io.File;
 import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.LayerBundleManager;
-import se.trixon.almond.util.swing.FileHelper;
+import se.trixon.almond.swing.FileHelper;
 
 /**
  *

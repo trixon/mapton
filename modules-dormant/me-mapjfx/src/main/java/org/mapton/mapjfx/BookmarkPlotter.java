@@ -32,7 +32,7 @@ import javax.imageio.ImageIO;
 import org.mapton.api.MBookmark;
 import org.mapton.api.MBookmarkManager;
 import org.openide.util.Exceptions;
-import se.trixon.almond.util.GraphicsHelper;
+import se.trixon.almond.core.GraphicsHelper;
 
 /**
  *

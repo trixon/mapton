@@ -40,12 +40,12 @@ import org.mapton.worldwind.api.LayerBundle;
 import org.mapton.worldwind.api.WWHelper;
 import org.openide.util.Exceptions;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.GraphicsHelper;
-import se.trixon.almond.util.MathHelper;
-import se.trixon.almond.util.Point2D;
-import se.trixon.almond.util.io.Geo;
-import se.trixon.almond.util.io.GeoLine;
-import se.trixon.almond.util.io.GeoPoint;
+import se.trixon.almond.core.MathHelper;
+import se.trixon.almond.core.Point2D;
+import se.trixon.almond.swing.GraphicsHelper;
+import se.trixon.almond.swing.io.Geo;
+import se.trixon.almond.swing.io.GeoLine;
+import se.trixon.almond.swing.io.GeoPoint;
 
 /**
  *

@@ -34,11 +34,11 @@ import org.mapton.api.MBaseDataManager;
 import org.mapton.api.Mapton;
 import static org.mapton.api.Mapton.getIconSizeToolBarIntDouble;
 import org.mapton.api.ui.MPopOver;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.ListItemCountLabel;
-import se.trixon.almond.util.icons.material.MaterialIcon;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.ListItemCountLabel;
+import se.trixon.almond.fx.MaterialIcon;
 
 /**
  *

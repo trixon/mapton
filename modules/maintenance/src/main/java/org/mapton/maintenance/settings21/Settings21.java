@@ -22,7 +22,7 @@ import org.openide.NotifyDescriptor;
 import org.openide.modules.OnStart;
 import org.openide.modules.Places;
 import se.trixon.almond.nbp.dialogs.NbOptionalDialog;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  * This class will notify the user of a change in user config/cache paths i.e.

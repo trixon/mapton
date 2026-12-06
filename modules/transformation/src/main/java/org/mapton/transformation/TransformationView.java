@@ -42,22 +42,22 @@ import org.geotools.api.referencing.operation.MathTransform;
 import org.geotools.api.referencing.operation.TransformException;
 import org.geotools.geometry.Position3D;
 import org.geotools.referencing.CRS;
-import se.trixon.almond.nbp.FileChooserHelper;
 import org.mapton.api.MCrsManager;
 import static org.mapton.api.Mapton.getIconSizeToolBarInt;
 import org.openide.filesystems.FileChooserBuilder;
 import org.openide.util.Exceptions;
 import org.openide.util.NbBundle;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.MathHelper;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.MaterialIcon;
+import se.trixon.almond.fx.component.LogPanel;
 import se.trixon.almond.nbp.Almond;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.MathHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.LogPanel;
-import se.trixon.almond.util.icons.material.MaterialIcon;
-import se.trixon.almond.util.io.CoordinateFormat;
-import se.trixon.almond.util.io.Geo;
-import se.trixon.almond.util.io.GeoPoint;
-import se.trixon.almond.util.swing.FileHelper;
+import se.trixon.almond.nbp.FileChooserHelper;
+import se.trixon.almond.swing.FileHelper;
+import se.trixon.almond.swing.io.CoordinateFormat;
+import se.trixon.almond.swing.io.Geo;
+import se.trixon.almond.swing.io.GeoPoint;
 
 /**
  *

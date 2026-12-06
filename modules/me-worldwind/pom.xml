@@ -41,6 +41,28 @@
         </plugins>
     </build>
     <dependencies>
+        <!--         Trixon
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>fx</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>swing</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>swingfx</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>nbp-core</artifactId>
+        </dependency>-->
+
         <!-- NetBeans -->
         <dependency>
             <groupId>org.netbeans.api</groupId>

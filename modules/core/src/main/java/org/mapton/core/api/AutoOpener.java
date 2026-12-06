@@ -20,7 +20,7 @@ import org.apache.commons.io.FilenameUtils;
 import org.mapton.api.MSimpleObjectStorageBoolean;
 import org.mapton.api.MSimpleObjectStorageManager;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

@@ -19,7 +19,7 @@ import java.util.ArrayList;
 import org.mapton.api.MBookmarkManager;
 import org.mapton.api.MPoi;
 import org.mapton.api.MPoiProvider;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

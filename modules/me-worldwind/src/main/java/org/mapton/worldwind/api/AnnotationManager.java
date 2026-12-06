@@ -32,9 +32,9 @@ import org.mapton.api.MLatLon;
 import org.mapton.api.Mapton;
 import org.mapton.worldwind.AnnotationLimitMode;
 import org.mapton.worldwind.AnnotationsOptions;
-import se.trixon.almond.util.CollectionHelper;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.core.CollectionHelper;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

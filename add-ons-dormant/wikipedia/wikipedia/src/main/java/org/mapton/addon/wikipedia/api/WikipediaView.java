@@ -41,7 +41,7 @@ import org.jsoup.Jsoup;
 import static org.mapton.addon.wikipedia.Module.LOG_TAG;
 import org.mapton.api.Mapton;
 import org.openide.util.Exceptions;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 public final class WikipediaView extends BorderPane {
 

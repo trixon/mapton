@@ -28,7 +28,7 @@ import org.apache.commons.lang3.StringUtils;
 import org.mapton.worldwind.api.LayerBundle;
 import org.openide.util.NbBundle;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

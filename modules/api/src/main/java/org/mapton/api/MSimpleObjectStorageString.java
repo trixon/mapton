@@ -17,7 +17,7 @@ package org.mapton.api;
 
 import java.io.File;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.fx.control.FileChooserPane;
+import se.trixon.almond.fx.component.FileChooserPane;
 
 /**
  *

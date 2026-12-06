@@ -23,7 +23,7 @@ import org.openide.modules.OnStart;
 import org.openide.util.NbPreferences;
 import se.trixon.almond.nbp.dialogs.NbMessage;
 import se.trixon.almond.nbp.dialogs.NbOptionalDialog;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  * This class will notify the user of a change in user config/cache paths i.e.

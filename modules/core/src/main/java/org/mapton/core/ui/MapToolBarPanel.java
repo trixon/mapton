@@ -25,7 +25,7 @@ import javafx.scene.text.Font;
 import org.controlsfx.control.NotificationPane;
 import org.mapton.api.MBannerManager;
 import static org.mapton.api.Mapton.getIconSizeToolBarInt;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

@@ -19,7 +19,7 @@ import java.util.LinkedHashMap;
 import org.mapton.api.MDict;
 import org.mapton.api.ui.forms.PropertiesBuilder;
 import org.mapton.worldwind.api.MapStyle;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

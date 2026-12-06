@@ -24,9 +24,9 @@ import org.controlsfx.control.action.ActionUtils;
 import org.mapton.core.api.ui.MPresetPopOver;
 import org.mapton.worldwind.api.MOptionsView;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.BindingHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.BindingHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

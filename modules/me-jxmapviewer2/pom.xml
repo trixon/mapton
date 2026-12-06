@@ -53,7 +53,7 @@
         <!-- Trixon -->
         <dependency>
             <groupId>se.trixon.almond</groupId>
-            <artifactId>almond-nbp-core</artifactId>
+            <artifactId>nbp-core</artifactId>
         </dependency>
 
         <!-- Other -->
@@ -66,6 +66,10 @@
                     <artifactId>commons-logging</artifactId>
                 </exclusion>
             </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>se.trixon.almond</groupId>
+            <artifactId>swing</artifactId>
         </dependency>
     </dependencies>
     <properties>

@@ -26,8 +26,8 @@ import org.mapton.api.MWmsStyle;
 import org.mapton.api.Mapton;
 import org.mapton.worldwind.api.MapStyle;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.StringHelper;
-import se.trixon.almond.util.fx.DelayedResetRunner;
+import se.trixon.almond.core.StringHelper;
+import se.trixon.almond.fx.DelayedResetRunner;
 
 /**
  *

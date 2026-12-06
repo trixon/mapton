@@ -17,7 +17,7 @@ package org.mapton.gmapsfx;
 
 import com.dlsc.gmapsfx.javascript.object.MapTypeIdEnum;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.OptionsBase;
+import se.trixon.almond.core.OptionsBase;
 
 /**
  *

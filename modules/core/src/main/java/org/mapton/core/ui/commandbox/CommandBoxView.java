@@ -41,9 +41,9 @@ import org.mapton.api.Mapton;
 import org.openide.util.Lookup;
 import org.openide.util.NbPreferences;
 import se.trixon.almond.nbp.Almond;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.StringHelper;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.StringHelper;
+import se.trixon.almond.core.SystemHelper;
 
 /**
  *

@@ -28,9 +28,9 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import org.mapton.api.MDict;
 import static org.mapton.worldwind.ModuleOptions.*;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.BindingHelper;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.BindingHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

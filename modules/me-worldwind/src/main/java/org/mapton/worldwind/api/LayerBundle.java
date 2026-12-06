@@ -50,9 +50,9 @@ import org.mapton.api.MTemporalRange;
 import org.mapton.api.Mapton;
 import org.openide.util.Exceptions;
 import org.openide.util.Lookup;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.DelayedResetRunner;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.DelayedResetRunner;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

@@ -16,8 +16,8 @@
 package org.mapton.api;
 
 import javax.swing.ImageIcon;
-import se.trixon.almond.util.icons.material.swing.MaterialIcon;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.MaterialIcon;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

@@ -24,7 +24,7 @@ import org.mapton.api.MKey;
 import org.mapton.api.MMaskerPaneBase;
 import org.mapton.api.MPrint;
 import org.mapton.api.MUpdater;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 
 /**
  *

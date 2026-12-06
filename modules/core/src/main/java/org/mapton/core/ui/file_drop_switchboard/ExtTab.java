@@ -33,7 +33,7 @@ import org.mapton.api.MCoordinateFileOpener;
 import org.mapton.api.MCrsManager;
 import org.mapton.api.MOptions;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 
 /**
  *

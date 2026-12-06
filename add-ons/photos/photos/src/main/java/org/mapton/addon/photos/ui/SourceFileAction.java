@@ -19,7 +19,7 @@ import javax.swing.filechooser.FileNameExtensionFilter;
 import org.controlsfx.control.action.Action;
 import org.mapton.addon.photos.api.MapoSourceManager;
 import org.openide.filesystems.FileChooserBuilder;
-import se.trixon.almond.util.swing.FileHelper;
+import se.trixon.almond.swing.FileHelper;
 
 /**
  *

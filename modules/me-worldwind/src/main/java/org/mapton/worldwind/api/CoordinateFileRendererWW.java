@@ -29,8 +29,8 @@ import org.mapton.api.MCoordinateFileManager;
 import org.mapton.api.MCoordinateFileOpener;
 import org.mapton.api.MKey;
 import org.mapton.core.api.MaptonNb;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.DelayedResetRunner;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.DelayedResetRunner;
 
 /**
  *

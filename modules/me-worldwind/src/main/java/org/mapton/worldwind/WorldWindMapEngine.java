@@ -58,9 +58,9 @@ import org.mapton.worldwind.api.WWHelper;
 import org.mapton.worldwind.ruler.RulerTabPane;
 import org.openide.modules.Places;
 import org.openide.util.lookup.ServiceProvider;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.swing.SwingHelper;
 
 /**
  *

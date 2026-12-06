@@ -39,8 +39,8 @@ import org.openide.util.Lookup;
 import org.openide.util.NbBundle;
 import se.trixon.almond.nbp.Almond;
 import se.trixon.almond.nbp.dialogs.NbMessage;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.FileHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.FileHelper;
 
 @ActionID(
         category = "Mapton",

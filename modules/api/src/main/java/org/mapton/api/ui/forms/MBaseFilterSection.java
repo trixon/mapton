@@ -26,9 +26,9 @@ import org.apache.commons.configuration2.PropertiesConfiguration;
 import org.apache.commons.lang3.Strings;
 import org.controlsfx.control.IndexedCheckModel;
 import org.controlsfx.tools.Borders;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.RangeSliderPane;
-import se.trixon.almond.util.fx.control.SliderPane;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.RangeSliderPane;
+import se.trixon.almond.fx.component.SliderPane;
 
 /**
  *

@@ -32,9 +32,9 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import org.controlsfx.control.SegmentedButton;
 import org.mapton.api.MDateFormula;
-import se.trixon.almond.util.DateHelper;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.control.DatePane;
+import se.trixon.almond.core.DateHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.component.DatePane;
 
 /**
  *

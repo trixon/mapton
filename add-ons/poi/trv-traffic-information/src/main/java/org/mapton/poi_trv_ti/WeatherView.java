@@ -43,7 +43,7 @@ import org.apache.commons.lang3.builder.ToStringStyle;
 import org.mapton.api.MGenericLoader;
 import org.openide.util.Exceptions;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.fx.FxHelper;
+import se.trixon.almond.fx.FxHelper;
 import se.trixon.trv_traffic_information.road.weathermeasurepoint.v2_1.Observation;
 import se.trixon.trv_traffic_information.road.weathermeasurepoint.v2_1.WeatherMeasurepoint;
 
